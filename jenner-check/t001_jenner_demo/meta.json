@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_jenner_demo",
+  "source_file": null,
+  "source_blob_sha": null,
+  "source_commit": null,
+  "tier": "demo",
+  "notes": "Demo fallback. Repo scripts import data from hardcoded Windows paths not in the repo and lean on PROC REG / PROC GPLOT. PROC REG currently errors on the hosted API because the server-side deployment is missing ods_renderer.py. PROC SQL select*, mean(x) trips DataFusion wildcard expansion (filed as regression test 301005 in EastAgile/jenner-language). This demo runs the arithmetic at the heart of Kutner Table 1.1 using DATA and PROC MEANS over a 25-row toluca sample."
+}
